@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VittoSpace — Desarrollo Web para LATAM</title>
+    <!-- Tailwind CSS mediante CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        cyber: {
+                            bg: '#090d16',
+                            card: '#111827',
+                            border: '#1f2937',
+                            neon: '#00f0ff',
+                            purple: '#8a2be2',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <!-- Iconos de Lucide -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="bg-cyber-bg text-gray-200 font-sans antialiased selection:bg-cyan-500 selection:text-black">
+
+    <!-- NAV BAR -->
+    <nav class="fixed top-0 w-full z-50 bg-cyber-bg/80 backdrop-blur-md border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3">
+                <div class="w-10 h-10 rounded-lg bg-gradient-to-tr from-cyan-500 to-purple-600 flex items-center justify-center font-bold text-black text-xl shadow-[0_0_15px_rgba(0,240,255,0.5)]">
+                    VS
+                </div>
+                <span class="text-2xl font-bold tracking-wider text-white">Vitto<span class="text-cyan-400">Space</span></span>
+            </div>
+            <div class="hidden md:flex space-x-8 text-sm font-medium">
+                <a href="#inicio" class="hover:text-cyan-400 transition-colors">Inicio</a>
+                <a href="#sobre-mi" class="hover:text-cyan-400 transition-colors">Sobre el Fundador</a>
+                <a href="#metodologia" class="hover:text-cyan-400 transition-colors">Metodología</a>
+                <a href="#faq" class="hover:text-cyan-400 transition-colors">FAQ</a>
+            </div>
+            <a href="#contacto" class="hidden sm:inline-flex items-center px-4 py-2 rounded-md bg-gradient-to-r from-cyan-500 to-blue-600 text-black font-semibold text-sm hover:shadow-[0_0_20px_rgba(0,240,255,0.4)] transition-all">
+                Solicitar Proyecto
+            </a>
+        </div>
+    </nav>
+
+    <!-- 1. HERO SECTION -->
+    <section id="inicio" class="min-h-screen pt-32 pb-20 flex items-center justify-center relative overflow-hidden">
+        <div class="absolute inset-0 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-purple-900/20 via-cyber-bg to-cyber-bg -z-10"></div>
+        <div class="max-w-5xl mx-auto px-4 text-center">
+            <span class="inline-block py-1 px-3 rounded-full bg-cyan-950/60 border border-cyan-500/30 text-cyan-400 text-xs font-semibold tracking-wider uppercase mb-6 shadow-[0_0_10px_rgba(0,240,255,0.2)]">
+                🚀 Ecosistema Digital Cibernético
+            </span>
+            <h1 class="text-5xl md:text-7xl font-extrabold text-white tracking-tight mb-6">
+                Desarrollo web para <span class="bg-gradient-to-r from-cyan-400 via-blue-500 to-purple-500 bg-clip-text text-transparent">toda LATAM</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-3xl mx-auto mb-10">
+                Un espacio donde transformamos ideas en productos digitales de alto rendimiento.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#contacto" class="w-full sm:w-auto px-8 py-4 rounded-lg bg-cyan-400 text-black font-bold text-base hover:bg-cyan-300 shadow-[0_0_25px_rgba(0,240,255,0.4)] transition-all">
+                    Solicitar Proyecto
+                </a>
+                <a href="#metodologia" class="w-full sm:w-auto px-8 py-4 rounded-lg border border-gray-700 bg-cyber-card/50 text-white font-semibold text-base hover:border-cyan-500/50 hover:bg-cyber-card transition-all">
+                    Ver Proceso
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. SECCIÓN SOBRE MÍ / FUNDADOR -->
+    <section id="sobre-mi" class="py-20 bg-cyber-card/30 border-y border-gray-800">
+        <div class="max-w-4xl mx-auto px-4">
+            <div class="bg-cyber-card border border-gray-800 rounded-2xl p-8 md:p-12 shadow-2xl relative">
+                <div class="absolute -top-3 left-8 px-4 py-1 bg-gradient-to-r from-cyan-500 to-purple-600 rounded-full text-xs font-bold text-black uppercase tracking-widest">
+                    Sobre el Fundador
+                </div>
+                <div class="space-y-6 text-gray-300 text-base leading-relaxed mt-2">
+                    <p>
+                        Le doy la bienvenida a <strong>VittoSpace</strong>. Mi nombre es <strong>Sergio Destefani</strong>, desarrollador web argentino de 33 años y estudiante de Derecho en la Universidad Nacional de La Matanza (UNLaM).
+                    </p>
+                    <p>
+                        A través de VittoSpace, busco tender un puente entre las ideas creativas y el ecosistema digital actual. Mi formación académica y mi experiencia en desarrollo web me permiten abordar cada proyecto cibernético no solo desde el aspecto estético y técnico, sino también con una visión organizada, analítica y orientada a resultados concretos.
+                    </p>
+                    <p>
+                        Trabajo junto a personas, profesionales y empresas que buscan consolidar su marca en la red mediante sitios web eficientes, adaptables y con una estructura sólida.
+                    </p>
+                    <p>
+                        Si tiene un proyecto en mente y busca la forma de hacerlo realidad en el mundo digital, estoy listo para colaborar y construir juntos la solución exacta que necesita.
+                    </p>
+                    <div class="pt-6 border-t border-gray-800">
+                        <p class="font-semibold text-white">Atentamente,</p>
+                        <p class="text-cyan-400 font-bold text-lg">Sergio Destefani</p>
+                        <p class="text-xs text-gray-500 uppercase tracking-wider">Desarrollador Web & Fundador de VittoSpace</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SECCIÓN PROCESO DE TRABAJO (METODOLOGÍA) -->
+    <section id="metodologia" class="py-20">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">Metodología de Desarrollo</h2>
+                <p class="text-gray-400">Proceso estructurado paso a paso para garantizar el éxito del proyecto.</p>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Tarjeta 1 -->
+                <div class="bg-cyber-card border border-gray-800 hover:border-cyan-500/50 p-6 rounded-xl transition-all group">
+                    <div class="w-12 h-12 rounded-lg bg-cyan-950/80 text-cyan-400 flex items-center justify-center font-bold text-xl mb-4 group-hover:scale-110 transition-transform">01</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Análisis y Validación</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Analizamos tu idea, validamos su viabilidad técnica y de negocio, y definimos el alcance ideal antes de escribir una sola línea de código.</p>
+                </div>
+                <!-- Tarjeta 2 -->
+                <div class="bg-cyber-card border border-gray-800 hover:border-cyan-500/50 p-6 rounded-xl transition-all group">
+                    <div class="w-12 h-12 rounded-lg bg-cyan-950/80 text-cyan-400 flex items-center justify-center font-bold text-xl mb-4 group-hover:scale-110 transition-transform">02</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Diseño UX/UI & Prototipado</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Diseñamos la experiencia de usuario y prototipamos el producto para visualizar el resultado y tomar decisiones tempranas con datos reales.</p>
+                </div>
+                <!-- Tarjeta 3 -->
+                <div class="bg-cyber-card border border-gray-800 hover:border-cyan-500/50 p-6 rounded-xl transition-all group">
+                    <div class="w-12 h-12 rounded-lg bg-cyan-950/80 text-cyan-400 flex items-center justify-center font-bold text-xl mb-4 group-hover:scale-110 transition-transform">03</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Desarrollo Iterativo</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Construimos tu producto con sprints iterativos, entregas constantes y visibilidad total del progreso en nuestra plataforma de clientes.</p>
+                </div>
+                <!-- Tarjeta 4 -->
+                <div class="bg-cyber-card border border-gray-800 hover:border-cyan-500/50 p-6 rounded-xl transition-all group">
+                    <div class="w-12 h-12 rounded-lg bg-cyan-950/80 text-cyan-400 flex items-center justify-center font-bold text-xl mb-4 group-hover:scale-110 transition-transform">04</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Gestión Estratégica</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Gestionamos el producto con foco estratégico: priorizamos funcionalidades, coordinamos el equipo y mantenemos el roadmap alineado a tus objetivos de negocio.</p>
+                </div>
+                <!-- Tarjeta 5 -->
+                <div class="bg-cyber-card border border-gray-800 hover:border-cyan-500/50 p-6 rounded-xl transition-all group md:col-span-2 lg:col-span-1">
+                    <div class="w-12 h-12 rounded-lg bg-cyan-950/80 text-cyan-400 flex items-center justify-center font-bold text-xl mb-4 group-hover:scale-110 transition-transform">05</div>
+                    <h3 class="text-xl font-bold text-white mb-2">Lanzamiento & Soporte</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Acompañamos el go-live con pruebas exhaustivas, despliegue controlado y soporte post-lanzamiento con paquetes de horas y mejoras continuas.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. PREGUNTAS FRECUENTES (FAQ) -->
+    <section id="faq" class="py-20 bg-cyber-card/30 border-t border-gray-800">
+        <div class="max-w-3xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-white text-center mb-10">Preguntas Frecuentes</h2>
+            
+            <div class="border border-gray-800 rounded-xl bg-cyber-card overflow-hidden">
+                <button id="faq-toggle" class="w-full p-6 text-left flex justify-between items-center focus:outline-none">
+                    <span class="font-bold text-white text-lg">¿Con qué tipo de empresas trabajan?</span>
+                    <i data-lucide="chevron-down" id="faq-icon" class="text-cyan-400 transition-transform duration-300"></i>
+                </button>
+                <div id="faq-content" class="hidden px-6 pb-6 text-gray-400 text-sm leading-relaxed border-t border-gray-800/50 pt-4">
+                    Con startups, pymes y grandes corporaciones que buscan escalar con tecnología. Ya sea que necesites crear un producto desde cero, sumar talento tech a tu equipo o mantener tu software funcionando al 100%, adaptamos el servicio a tus objetivos.
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. CONTACTO Y FORMULARIO -->
+    <section id="contacto" class="py-20">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="bg-cyber-card border border-gray-800 p-8 md:p-10 rounded-2xl shadow-2xl">
+                <h2 class="text-3xl font-bold text-white text-center mb-2">Inicia tu proyecto en VittoSpace</h2>
+                <p class="text-gray-400 text-center mb-8 text-sm">Completa el formulario y nos pondremos en contacto a la brevedad.</p>
+                
+                <form class="space-y-6">
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Nombre completo *</label>
+                        <input type="text" required class="w-full bg-cyber-bg border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="Ej. Carlos Mendoza">
+                    </div>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Email de contacto *</label>
+                            <input type="email" required class="w-full bg-cyber-bg border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="tu@empresa.com">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Teléfono / WhatsApp *</label>
+                            <input type="tel" required class="w-full bg-cyber-bg border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="+54 9 ...">
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Empresa / Proyecto *</label>
+                        <input type="text" required class="w-full bg-cyber-bg border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="Nombre de tu marca o idea">
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-semibold text-gray-300 uppercase tracking-wider mb-2">Mensaje o descripción del proyecto *</label>
+                        <textarea rows="4" required class="w-full bg-cyber-bg border border-gray-700 rounded-lg px-4 py-3 text-white focus:outline-none focus:border-cyan-400 transition-colors" placeholder="Detalla brevemente lo que necesitas..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 rounded-lg bg-gradient-to-r from-cyan-400 to-blue-600 text-black font-bold text-base hover:shadow-[0_0_25px_rgba(0,240,255,0.4)] transition-all">
+                        Enviar Solicitud de Proyecto
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-gray-800 bg-cyber-bg py-12">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-6">
+            <div class="flex items-center space-x-3">
+                <div class="w-8 h-8 rounded-lg bg-cyan-400 flex items-center justify-center font-bold text-black text-sm">
+                    VS
+                </div>
+                <span class="text-xl font-bold text-white">VittoSpace</span>
+            </div>
+            
+            <p class="text-gray-500 text-sm">© 2026 VittoSpace. Todos los derechos reservados.</p>
+            
+            <div class="flex items-center space-x-6">
+                <a href="https://wa.me/" target="_blank" class="inline-flex items-center text-cyan-400 hover:text-cyan-300 text-sm font-semibold">
+                    <i data-lucide="message-square" class="w-4 h-4 mr-2"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Script para Interacciones del FAQ e Iconos -->
+    <script>
+        lucide.createIcons();
+        
+        // Acordeón FAQ
+        const faqToggle = document.getElementById('faq-toggle');
+        const faqContent = document.getElementById('faq-content');
+        const faqIcon = document.getElementById('faq-icon');
+
+        faqToggle.addEventListener('click', () => {
+            faqContent.classList.toggle('hidden');
+            faqIcon.classList.toggle('rotate-180');
+        });
+    </script>
+</body>
+</html>
